@@ -125,7 +125,7 @@ Library_Management_System/
 
 ```markdown
 ## 👨‍💻 Author
-Kartik Gupta
+Aishwary Kumar Sahu
 
 ## 📄 License
 This project is developed for academic purposes.
