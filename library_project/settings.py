@@ -59,7 +59,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'library_db',
         'USER': 'root',
-        'PASSWORD': '2254',
+        'PASSWORD': '1000020771',
         'HOST': 'localhost',
         'PORT': '3306',
     }
